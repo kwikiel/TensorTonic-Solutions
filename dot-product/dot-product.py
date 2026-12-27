@@ -4,7 +4,8 @@ def dot_product(x: list, y: list) -> float:
     """
     Returns the dot product as a float.
     """
-    x = np.asarray(x, dtype=float)
-    y = np.asarray(y, dtype=float)
+    total = 0
 
-    return float(np.dot(x, y))
+    for a, b in zip(x, y):
+        total = total + a * b 
+    return total 
